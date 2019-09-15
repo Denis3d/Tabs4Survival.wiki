@@ -14,7 +14,7 @@ repositories {
     }
 }
 ```
-Next you need to add the dependency itself. In dependencies, add `compile fg.deobf("ml.denis3d:tabs4survival:VERSION")` (replace `VERSION` by the last version avaible on [curseforge page](https://www.curseforge.com/minecraft/mc-mods/tabs4survival)). The dependencies block should look something like that :
+Next you need to add the dependency itself. In dependencies, add `compile fg.deobf("tabs4survival:tabs4survival:MC_VERSION:MOD_VERSION")` (replace `MC_VERSION` by the last version avaible on [curseforge page](https://www.curseforge.com/minecraft/mc-mods/tabs4survival) and `MC_VERSION` by your minecraft version). The dependencies block should look something like that :
 ```gradle
 dependencies {
     minecraft 'net.minecraftforge:forge:1.14.4-28.0.100'
