@@ -18,7 +18,7 @@ Next you need to add the dependency itself. In dependencies, add `compile fg.deo
 ```gradle
 dependencies {
     minecraft 'net.minecraftforge:forge:1.14.4-28.0.100'
-    compile fg.deobf("ml.denis3d:tabs4survival:1.0.0")
+    compile fg.deobf("tabs4survival:tabs4survival:1.14.4:1.0.0")
 }
 ```
 You need to refresh your gradle project. Otherwise change you make will not be apply.
