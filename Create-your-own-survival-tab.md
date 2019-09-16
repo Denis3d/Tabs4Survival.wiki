@@ -84,5 +84,17 @@ public static class RegistryEvents {
 }
 ```
 
+## Add Tabs4Survival as a required dependenciy
+
+Add this code at the end of your `mods.toml` file (in resources/META-INF folder). Just replace YOUR_MODID by your modid.
+```TOML
+[[dependencies.YOUR_MODID]]
+    modId="tabs4survival"
+    mandatory=true
+    versionRange="[1.0.0,)"
+    ordering="NONE"
+    side="BOTH"
+```
+
 ## Result :
 ![Result](https://user-images.githubusercontent.com/35769613/64910573-b30d8600-d70f-11e9-8c8d-4e37c43127e2.PNG)
