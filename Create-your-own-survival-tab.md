@@ -98,3 +98,7 @@ Add this code at the end of your `mods.toml` file (in resources/META-INF folder)
 
 ## Result :
 ![Result](https://user-images.githubusercontent.com/35769613/64910573-b30d8600-d70f-11e9-8c8d-4e37c43127e2.PNG)
+
+## Misc
+**Can I repack this mod in my own mod ?**
+     No, you can't repack this mod inside your one because downloading the mod on this page is the only way I have to be rewarded for my work. You can uplaod a mod who use Tabs4Survival in curseforge but you need to add it as dependency. You can still contact me if you want to discute about that.
